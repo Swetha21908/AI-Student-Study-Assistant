@@ -22,7 +22,7 @@ function App() {
       if (!token) return
 
       try {
-        const response = await fetch('http://10.240.169.36:5001/api/auth/verify', {
+        const response = await fetch('https://ai-student-study-assistant-1.onrender.com/api/auth/verify', {
           headers: {
             Authorization: `Bearer ${token}`
           }
@@ -79,7 +79,7 @@ function App() {
     try {
       const endpoint = authMode === 'login' ? 'login' : 'register'
 
-      const response = await fetch(`http://10.240.169.36:5001/api/auth/${endpoint}`, {
+      const response = await fetch(`https://ai-student-study-assistant-1.onrender.com/api/auth/${endpoint}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -129,7 +129,7 @@ function App() {
 
       try {
         const response = await fetch(
-          'http://10.240.169.36:5001/api/study-tasks',
+          'https://ai-student-study-assistant-1.onrender.com/api/study-tasks',
           {
             headers: {
               Authorization: `Bearer ${localStorage.getItem('studentToken')}`
@@ -169,7 +169,7 @@ function App() {
     try {
       console.log("FETCH STARTED");
       const response = await fetch(
-        'http://10.240.169.36:5001/api/ai/ask',
+        'https://ai-student-study-assistant-1.onrender.com/api/ai/ask',
         {
           method: 'POST',
           headers: {
@@ -226,7 +226,7 @@ function App() {
 
     try {
       const response = await fetch(
-        'http://10.240.169.36:5001/api/study-tasks',
+        'https://ai-student-study-assistant-1.onrender.com/api/study-tasks',
         {
           method: 'POST',
           headers: {
@@ -256,7 +256,7 @@ function App() {
 
     try {
       const response = await fetch(
-        `http://10.240.169.36:5001/api/study-tasks/${id}`,
+        `https://ai-student-study-assistant-1.onrender.com/api/study-tasks/${id}`,
         {
           method: 'PUT',
           headers: {
@@ -285,7 +285,7 @@ function App() {
   const deleteStudyTask = async (id) => {
     try {
       const response = await fetch(
-        `http://10.240.169.36:5001/api/study-tasks/${id}`,
+        `https://ai-student-study-assistant-1.onrender.com/api/study-tasks/${id}`,
         {
           method: 'DELETE',
           headers: {
@@ -328,7 +328,7 @@ function App() {
 
     try {
       const response = await fetch(
-        'http://10.240.169.36:5001/api/ai/quiz',
+        'https://ai-student-study-assistant-1.onrender.com/api/ai/quiz',
         {
           method: 'POST',
           headers: {
@@ -362,7 +362,7 @@ function App() {
 
     try {
       const response = await fetch(
-        'http://10.240.169.36:5001/api/ai/notes',
+        'https://ai-student-study-assistant-1.onrender.com/api/ai/notes',
         {
           method: 'POST',
           headers: {
