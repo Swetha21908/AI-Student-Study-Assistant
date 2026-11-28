@@ -1,4 +1,4 @@
-const StudyTask = require("../models/StudyTask");
+const StudyTask = require("../models/studyTask");
 
 // GET STUDENT TASKS
 const getTasks = async (req, res) => {
