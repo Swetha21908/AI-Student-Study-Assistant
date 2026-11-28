@@ -1,0 +1,10 @@
+@"
+node_modules/
+.env
+.env.*
+!.env.example
+frontend/dist/
+"@ | Set-Content .gitignore
+/AI-Student-Study-Assistant/
+playground-5.mongodb.js
+/frontend/vite-error.txt
